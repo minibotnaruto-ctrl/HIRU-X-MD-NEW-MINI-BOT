@@ -1,4 +1,4 @@
-# CYBAR-LOKU-RIKO-MINI-BOT-V.1
+# HIRU X MD
 
 *𝐇𝐢𝐫𝐮 𝐗 𝐌𝐝 𝐖𝙷𝙰𝚃𝚂𝙰𝙿𝙿 𝐌𝙸𝙽𝙸 𝐁𝙾𝚃.....😘💗*
 
@@ -13,7 +13,7 @@
 
 <!-- Alive Footer Animation -->
 <p align="center">
-  <img src="https://i.imgur.com/dBaSKWF.gif" height="50" width="100%">
+  <img src="https://files.catbox.moe/p2f8x0.jpg" height="50" width="100%">
 </p>
 
 </p>
@@ -21,7 +21,7 @@
 <!-- Banner Image -->
 <p align="center">
   <a href="https://i.imghippo.com/files/GFuA9132q.jpg">
-    <img src="https://i.imghippo.com/files/GFuA9132q.jpg" width="100%" height="auto">
+    <img src="https://files.catbox.moe/p2f8x0.jpg" width="100%" height="auto">
   </a>
 </p>
 
@@ -47,7 +47,7 @@
 
 <!-- Alive Footer Animation -->
 <p align="center">
-  <img src="https://i.imgur.com/dBaSKWF.gif" height="50" width="100%">
+  <img src="https://files.catbox.moe/p2f8x0.jpg" height="50" width="100%">
 </p>
 imgur.com/dBaSKWF.gif" height="50" width="100%">
 </p>
